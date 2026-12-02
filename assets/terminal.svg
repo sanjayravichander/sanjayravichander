@@ -1,0 +1,40 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="900" height="400" viewBox="0 0 900 400">
+<defs>
+<linearGradient id="bd" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="#00d4ff"/><stop offset=".5" stop-color="#7c5cff"/><stop offset="1" stop-color="#ff4ecd"/>
+<animateTransform attributeName="gradientTransform" type="rotate" values="0 .5 .5;360 .5 .5" dur="8s" repeatCount="indefinite"/></linearGradient>
+<style>
+.t{font:15px 'Consolas','Menlo','Courier New',monospace;}
+.bar{font:600 13px 'Segoe UI',Arial,sans-serif;fill:#8b949e}
+.cur{animation:b 1s steps(1) infinite} @keyframes b{50%{opacity:0}}
+</style>
+</defs>
+<rect x="2" y="2" width="896" height="396" rx="14" fill="#0d1117" stroke="url(#bd)" stroke-width="2.5"/>
+<rect x="2" y="2" width="896" height="40" rx="14" fill="#161b22"/><rect x="2" y="28" width="896" height="14" fill="#161b22"/>
+<circle cx="28" cy="22" r="6.5" fill="#ff5f56"/><circle cx="50" cy="22" r="6.5" fill="#ffbd2e"/><circle cx="72" cy="22" r="6.5" fill="#27c93f"/>
+<text x="450" y="27" text-anchor="middle" class="bar">sanjay@genai-lab: ~/portfolio</text>
+<clipPath id="c00"><rect x="28" y="69" height="24" width="0"><animate attributeName="width" values="0;0;840;840;0" keyTimes="0;0.025;0.0813;0.96;1" dur="16.0s" repeatCount="indefinite"/></rect></clipPath>
+<text x="32" y="86" class="t" clip-path="url(#c00)"><tspan fill="#ff7b72">$</tspan> <tspan fill="#e6edf3">whoami</tspan></text>
+<clipPath id="c01"><rect x="28" y="91" height="24" width="0"><animate attributeName="width" values="0;0;840;840;0" keyTimes="0;0.0938;0.1156;0.96;1" dur="16.0s" repeatCount="indefinite"/></rect></clipPath>
+<text x="32" y="108" class="t" fill="#9fd8ff" clip-path="url(#c01)">sanjay — AI/ML Engineer, Chennai 🇮🇳</text>
+<clipPath id="c10"><rect x="28" y="119" height="24" width="0"><animate attributeName="width" values="0;0;840;840;0" keyTimes="0;0.1687;0.225;0.96;1" dur="16.0s" repeatCount="indefinite"/></rect></clipPath>
+<text x="32" y="136" class="t" clip-path="url(#c10)"><tspan fill="#ff7b72">$</tspan> <tspan fill="#e6edf3">cat experience.txt</tspan></text>
+<clipPath id="c11"><rect x="28" y="141" height="24" width="0"><animate attributeName="width" values="0;0;840;840;0" keyTimes="0;0.2375;0.2594;0.96;1" dur="16.0s" repeatCount="indefinite"/></rect></clipPath>
+<text x="32" y="158" class="t" fill="#9fd8ff" clip-path="url(#c11)">2+ yrs · GenAI tools for automotive embedded software</text>
+<clipPath id="c20"><rect x="28" y="169" height="24" width="0"><animate attributeName="width" values="0;0;840;840;0" keyTimes="0;0.3125;0.3688;0.96;1" dur="16.0s" repeatCount="indefinite"/></rect></clipPath>
+<text x="32" y="186" class="t" clip-path="url(#c20)"><tspan fill="#ff7b72">$</tspan> <tspan fill="#e6edf3">ls ./stack</tspan></text>
+<clipPath id="c21"><rect x="28" y="191" height="24" width="0"><animate attributeName="width" values="0;0;840;840;0" keyTimes="0;0.3813;0.4031;0.96;1" dur="16.0s" repeatCount="indefinite"/></rect></clipPath>
+<text x="32" y="208" class="t" fill="#9fd8ff" clip-path="url(#c21)">llama.cpp  RAG  LangChain  PyTorch  FastAPI  Docker</text>
+<clipPath id="c30"><rect x="28" y="219" height="24" width="0"><animate attributeName="width" values="0;0;840;840;0" keyTimes="0;0.4562;0.5125;0.96;1" dur="16.0s" repeatCount="indefinite"/></rect></clipPath>
+<text x="32" y="236" class="t" clip-path="url(#c30)"><tspan fill="#ff7b72">$</tspan> <tspan fill="#e6edf3">./fixgen --run qac_report.xlsx</tspan></text>
+<clipPath id="c31"><rect x="28" y="241" height="24" width="0"><animate attributeName="width" values="0;0;840;840;0" keyTimes="0;0.525;0.5469;0.96;1" dur="16.0s" repeatCount="indefinite"/></rect></clipPath>
+<text x="32" y="258" class="t" fill="#9fd8ff" clip-path="url(#c31)">✔ 29 safety checks passed · fix verified by QAC re-run</text>
+<clipPath id="c40"><rect x="28" y="269" height="24" width="0"><animate attributeName="width" values="0;0;840;840;0" keyTimes="0;0.6;0.6562;0.96;1" dur="16.0s" repeatCount="indefinite"/></rect></clipPath>
+<text x="32" y="286" class="t" clip-path="url(#c40)"><tspan fill="#ff7b72">$</tspan> <tspan fill="#e6edf3">./ut-automation --scenarios all</tspan></text>
+<clipPath id="c41"><rect x="28" y="291" height="24" width="0"><animate attributeName="width" values="0;0;840;840;0" keyTimes="0;0.6687;0.6906;0.96;1" dur="16.0s" repeatCount="indefinite"/></rect></clipPath>
+<text x="32" y="308" class="t" fill="#9fd8ff" clip-path="url(#c41)">✔ test formulas generated · UT effort ↓ 40–45%</text>
+<clipPath id="c50"><rect x="28" y="319" height="24" width="0"><animate attributeName="width" values="0;0;840;840;0" keyTimes="0;0.7438;0.8;0.96;1" dur="16.0s" repeatCount="indefinite"/></rect></clipPath>
+<text x="32" y="336" class="t" clip-path="url(#c50)"><tspan fill="#ff7b72">$</tspan> <tspan fill="#e6edf3">echo $STATUS</tspan></text>
+<clipPath id="c51"><rect x="28" y="341" height="24" width="0"><animate attributeName="width" values="0;0;840;840;0" keyTimes="0;0.8125;0.8344;0.96;1" dur="16.0s" repeatCount="indefinite"/></rect></clipPath>
+<text x="32" y="358" class="t" fill="#9fd8ff" clip-path="url(#c51)">🚀 open to AI/ML Engineer roles — let’s talk!</text>
+<rect class="cur" x="32" y="372" width="9" height="17" fill="#00d4ff"/>
+</svg>

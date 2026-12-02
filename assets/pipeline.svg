@@ -1,0 +1,40 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1100" height="230" viewBox="0 0 1100 230">
+<defs><filter id="g" x="-2" y="-2" width="5" height="5"><feGaussianBlur stdDeviation="2.5" result="b"/><feMerge><feMergeNode in="b"/><feMergeNode in="SourceGraphic"/></feMerge></filter>
+<style>
+.h{font:700 16px 'Segoe UI',Arial,sans-serif} .s{font:12px 'Consolas','Menlo',monospace;fill:#8b949e}
+.ttl{font:700 18px 'Segoe UI',Arial,sans-serif;fill:#e6edf3} .cap{font:13px 'Consolas','Menlo',monospace;fill:#8b949e}
+.glow{opacity:0;animation:gl 5.0s ease-in-out infinite} @keyframes gl{0%,100%{opacity:0} 8%{opacity:.22} 22%{opacity:0}}
+.dash{animation:dm 1s linear infinite} @keyframes dm{to{stroke-dashoffset:-20}}
+</style></defs>
+<rect width="1100" height="230" rx="16" fill="#0a0f18"/>
+<text x="30" y="42" class="ttl">⚙️ FixGen AI — how a MISRA warning becomes a verified fix</text>
+<g><circle r="5" fill="#9fefff" filter="url(#g)"><animateMotion dur="5.0s" begin="0.00s" repeatCount="indefinite" path="M115.0 118.0 L985.0 118.0"/></circle><circle r="5" fill="#9fefff" filter="url(#g)"><animateMotion dur="5.0s" begin="1.67s" repeatCount="indefinite" path="M115.0 118.0 L985.0 118.0"/></circle><circle r="5" fill="#9fefff" filter="url(#g)"><animateMotion dur="5.0s" begin="3.33s" repeatCount="indefinite" path="M115.0 118.0 L985.0 118.0"/></circle></g><line x1="200.0" y1="118.0" x2="247.5" y2="118.0" stroke="#2b6a8f" stroke-width="2" stroke-dasharray="4 6" class="dash"/><line x1="417.5" y1="118.0" x2="465.0" y2="118.0" stroke="#2b6a8f" stroke-width="2" stroke-dasharray="4 6" class="dash"/><line x1="635.0" y1="118.0" x2="682.5" y2="118.0" stroke="#2b6a8f" stroke-width="2" stroke-dasharray="4 6" class="dash"/><line x1="852.5" y1="118.0" x2="900.0" y2="118.0" stroke="#2b6a8f" stroke-width="2" stroke-dasharray="4 6" class="dash"/>
+<g>
+<rect x="30.0" y="70" width="170" height="96" rx="14" fill="#0d1117" stroke="#00d4ff" stroke-opacity=".55" stroke-width="1.5"/>
+<rect x="30.0" y="70" width="170" height="96" rx="14" fill="#00d4ff" class="glow" style="animation-delay:0.00s"/>
+<text x="115.0" y="104" text-anchor="middle" font-size="24">📄</text>
+<text x="115.0" y="132" text-anchor="middle" class="h" fill="#00d4ff">QAC Report</text>
+<text x="115.0" y="152" text-anchor="middle" class="s">warnings + code</text></g><g>
+<rect x="247.5" y="70" width="170" height="96" rx="14" fill="#0d1117" stroke="#7c5cff" stroke-opacity=".55" stroke-width="1.5"/>
+<rect x="247.5" y="70" width="170" height="96" rx="14" fill="#7c5cff" class="glow" style="animation-delay:1.00s"/>
+<text x="332.5" y="104" text-anchor="middle" font-size="24">🔎</text>
+<text x="332.5" y="132" text-anchor="middle" class="h" fill="#7c5cff">Context</text>
+<text x="332.5" y="152" text-anchor="middle" class="s">KB + agentic grep</text></g><g>
+<rect x="465.0" y="70" width="170" height="96" rx="14" fill="#0d1117" stroke="#ff4ecd" stroke-opacity=".55" stroke-width="1.5"/>
+<rect x="465.0" y="70" width="170" height="96" rx="14" fill="#ff4ecd" class="glow" style="animation-delay:2.00s"/>
+<text x="550.0" y="104" text-anchor="middle" font-size="24">🧠</text>
+<text x="550.0" y="132" text-anchor="middle" class="h" fill="#ff4ecd">Local LLM</text>
+<text x="550.0" y="152" text-anchor="middle" class="s">Qwen2.5-Coder 32B</text></g><g>
+<rect x="682.5" y="70" width="170" height="96" rx="14" fill="#0d1117" stroke="#ffbd2e" stroke-opacity=".55" stroke-width="1.5"/>
+<rect x="682.5" y="70" width="170" height="96" rx="14" fill="#ffbd2e" class="glow" style="animation-delay:3.00s"/>
+<text x="767.5" y="104" text-anchor="middle" font-size="24">🛡️</text>
+<text x="767.5" y="132" text-anchor="middle" class="h" fill="#ffbd2e">29+ Checks</text>
+<text x="767.5" y="152" text-anchor="middle" class="s">AST · compile · rules</text></g><g>
+<rect x="900.0" y="70" width="170" height="96" rx="14" fill="#0d1117" stroke="#27c93f" stroke-opacity=".55" stroke-width="1.5"/>
+<rect x="900.0" y="70" width="170" height="96" rx="14" fill="#27c93f" class="glow" style="animation-delay:4.00s"/>
+<text x="985.0" y="104" text-anchor="middle" font-size="24">✅</text>
+<text x="985.0" y="132" text-anchor="middle" class="h" fill="#27c93f">Verified Fix</text>
+<text x="985.0" y="152" text-anchor="middle" class="s">QAC re-run</text></g>
+
+<text x="550.0" y="208" text-anchor="middle" class="cap">100% offline · source code never leaves the machine · engineer approves every fix</text>
+</svg>
